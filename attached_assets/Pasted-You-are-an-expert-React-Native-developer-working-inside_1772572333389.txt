@@ -1,0 +1,191 @@
+You are an expert React Native developer working inside Replit.
+
+Create a FULLY WORKING Android application using React Native CLI (NOT Expo Go).
+
+The app must be production-ready and fully offline.
+
+=========================================
+PROJECT SETUP (IMPORTANT)
+=========================
+
+1. Initialize a React Native CLI project.
+2. Ensure compatibility inside Replit environment.
+3. Use only lightweight and stable dependencies.
+4. Avoid unnecessary large libraries.
+5. Make sure project can be exported and built as APK externally.
+
+=========================================
+APP NAME:
+Offline Legal & Document Assistant
+==================================
+
+PRIMARY REQUIREMENT:
+
+* The app must work 100% offline.
+* No API calls.
+* No backend.
+* All data stored locally.
+* Google AdMob ad space must be included (Banner + Interstitial structure).
+* Use test ad IDs for development.
+
+=========================================
+STACK REQUIREMENTS
+==================
+
+Navigation: @react-navigation/native
+Database: react-native-sqlite-storage
+PDF Generation: react-native-html-to-pdf
+Ads: react-native-google-mobile-ads
+Storage: AsyncStorage
+
+=========================================
+CORE FEATURES
+=============
+
+1. HOME SCREEN
+
+* Grid layout (6 main cards)
+* Banner Ad at bottom
+* Clean professional UI
+* Dark Blue + White theme
+
+Categories:
+
+* Legal Documents
+* Agreements
+* Applications
+* Invoice Generator
+* Calculators
+* Legal Guide
+
+---
+
+2. DOCUMENT GENERATOR (OFFLINE)
+
+Create reusable document template engine.
+
+Documents:
+
+* Rent Agreement
+* Sale Agreement
+* Affidavit
+* Job Application
+* FIR Application
+* Leave Application
+* Freelance Contract
+
+Each document:
+
+* Form screen
+* Validate inputs
+* Generate formatted preview
+* Convert to PDF
+* Save to SQLite
+* Share option
+
+After every 3 successful document generations:
+Show Interstitial Ad.
+
+---
+
+3. INVOICE GENERATOR
+
+* Add items dynamically
+* Auto calculate total
+* Optional tax %
+* Save invoice history in SQLite
+* Export as PDF
+
+---
+
+4. CALCULATORS
+
+* Rent Increment Calculator
+* Commission Calculator
+* Profit Calculator
+* Stamp Estimate Calculator
+
+---
+
+5. LEGAL GUIDE
+   Store offline JSON content:
+
+* Tenant Rights
+* Property Rights
+* Basic Contracts
+* Business Registration Info
+
+---
+
+6. SETTINGS
+
+* Language toggle (English / Urdu)
+* Clear local database
+* Backup to local JSON file
+* Restore from backup
+
+=========================================
+DATABASE STRUCTURE (SQLite)
+===========================
+
+Tables:
+
+documents:
+
+* id
+* title
+* type
+* content
+* created_at
+
+invoices:
+
+* id
+* client_name
+* total
+* created_at
+
+settings:
+
+* language
+
+=========================================
+UI REQUIREMENTS
+===============
+
+* Card-based layout
+* Proper spacing
+* Responsive design
+* Modern typography
+* No inline messy styling
+* Create reusable components
+
+=========================================
+FOLDER STRUCTURE
+================
+
+/src
+/components
+/screens
+/navigation
+/database
+/utils
+/templates
+/assets
+
+=========================================
+IMPORTANT
+=========
+
+* Provide COMPLETE source code.
+* Provide package.json.
+* Provide installation steps.
+* Provide instructions to build APK.
+* Use AdMob test IDs.
+* Add comments in important sections.
+* No placeholder logic.
+* Everything must be functional.
+
+Make the project scalable and clean.
+Do not skip any implementation.
+Generate working production-level code.

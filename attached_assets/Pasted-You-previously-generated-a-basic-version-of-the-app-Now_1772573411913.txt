@@ -1,0 +1,101 @@
+You previously generated a basic version of the app.
+Now upgrade it to a PROFESSIONAL SMART OFFLINE PRODUCT.
+
+IMPORTANT:
+Users must NOT manually type full document text.
+Documents must be AUTO-GENERATED from structured fields.
+
+========================================
+DOCUMENT SYSTEM – FIX THIS PROPERLY
+===================================
+
+For each document type:
+
+Example: Rent Agreement
+
+Instead of:
+Large text box
+
+Use:
+Structured Form Fields:
+
+* Landlord Name
+* Tenant Name
+* Property Address
+* Monthly Rent
+* Security Deposit
+* Start Date
+* Duration
+
+When user submits:
+Auto generate a professionally formatted legal agreement paragraph using these fields.
+
+The app must dynamically insert values into a predefined legal template.
+
+Example output:
+"This Rent Agreement is made between [Landlord Name] and [Tenant Name]..."
+
+Do this for ALL document types.
+
+Create a reusable template engine function:
+generateDocument(templateType, formData)
+
+========================================
+INVOICE SYSTEM – UPGRADE
+========================
+
+Add:
+
+* Discount (flat amount or percentage toggle)
+* Tax %
+* Subtotal auto calculation
+* Grand total calculation
+* Live preview updates
+
+Calculation Logic:
+
+Subtotal = Sum of items
+If discount type is percentage:
+Discount = Subtotal * %
+Else:
+Discount = Flat value
+
+Tax = (Subtotal - Discount) * Tax%
+Grand Total = Subtotal - Discount + Tax
+
+Show full breakdown in preview.
+
+========================================
+MAKE IT PROFESSIONAL
+====================
+
+Add:
+
+* Document Preview Screen
+* Edit before save option
+* Recently Generated Documents section
+* Proper validation errors
+* Clean UI spacing
+* Reusable form component
+* Utility file for all calculations
+
+========================================
+USER EXPERIENCE IMPROVEMENT
+===========================
+
+* Auto-fill today's date
+* Auto-format currency
+* Prevent negative totals
+* Show confirmation before saving
+
+========================================
+DO NOT:
+
+* Use large manual text inputs for full documents.
+* Leave invoice without discount logic.
+* Skip calculation validation.
+
+Upgrade the existing project properly.
+Rewrite components if needed.
+Keep it fully offline.
+Keep AdMob structure intact.
